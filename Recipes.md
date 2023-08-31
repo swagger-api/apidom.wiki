@@ -77,7 +77,7 @@ const dereferenced2 = await dereferenceApiDOM(referenceElement1, {
 console.dir([dereferenced1, dereferenced2]);
 ```
 
-### Concurrent dereferencing of ApiDOM fragments
+## Concurrent dereferencing of ApiDOM fragments
 
 **fixture.json**
 
