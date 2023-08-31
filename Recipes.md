@@ -62,6 +62,8 @@ const dereferenced1 = await dereferenceApiDOM(referenceElement1, {
   },
 });
 
+refSet.rootRef = null;
+
 const dereferenced2 = await dereferenceApiDOM(referenceElement1, {
   resolve: {
     baseURI: reference2.uri,
@@ -70,7 +72,7 @@ const dereferenced2 = await dereferenceApiDOM(referenceElement1, {
     mediaType: mediaTypes.latest('json'),
   },
   dereference: {
-    refSet,
+    refSet: refSet.add(reference2),
   },
 });
 
