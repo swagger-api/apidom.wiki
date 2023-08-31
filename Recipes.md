@@ -1,5 +1,8 @@
 ## Sequential dereferencing of ApiDOM fragments
 
+The goal of this recipe is to demonstrate how to dereference ApiDOM fragments in sequential
+way, reusing the single instance of `ReferenceSet`.  
+
 **fixture.json**
 
 ```json
@@ -80,6 +83,9 @@ console.dir([dereferenced1, dereferenced2]);
 ```
 
 ## Concurrent dereferencing of ApiDOM fragments
+
+The goal of this recipe is to demonstrate how to dereference ApiDOM fragments in concurrent
+way, using specialized `SharedReferenceSet` instances.
 
 **fixture.json**
 
